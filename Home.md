@@ -3,7 +3,7 @@
 1. Don't commit on master directly.
 2. Create pull request.
 3. Branch name should use the following [Story]/[task]/[my-name]
-4. DO NOT COMMIT SENSITIVE DATA LIKE API KEYS, USE ENVIRONMENT VARIABLES!
+4. **DO NOT COMMIT SENSITIVE DATA LIKE API KEYS, USE ENVIRONMENT VARIABLES!**
 
 # Names: 
 * Use PascalCase for type names.
